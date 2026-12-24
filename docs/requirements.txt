@@ -14,3 +14,7 @@ jinja2>=3.1.6 # not directly required, pinned by Snyk to avoid a vulnerability
 idna>=3.22 # not directly required, pinned by Snyk to avoid a vulnerability
 urllib3>=2.8.1 # not directly required, pinned by Snyk to avoid a vulnerability
 zipp>=4.1.2 # not directly required, pinned by Snyk to avoid a vulnerability
+docutils>=0.23.1 # not directly required, pinned by Snyk to avoid a vulnerability
+msgpack>=1.2.1 # not directly required, pinned by Snyk to avoid a vulnerability
+soupsieve>=2.8.4 # not directly required, pinned by Snyk to avoid a vulnerability
+filelock>=3.20.1 # not directly required, pinned by Snyk to avoid a vulnerability
